@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**212 free courses** live right now, **2245 sessions** across **18 domains**, on **227 live sites**. All free, all in the browser.
+**216 free courses** live right now, **2269 sessions** across **18 domains**, on **231 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Data-Centric AI](https://phoebefu6.github.io/learn-data-centric-ai-with-phoebe/)
-Hold the model fixed, fix the data - label consistency, confident learning...
+**📘 Today from the shelf** · [PDPA + DNC (Singapore)](https://phoebefu6.github.io/learn-pdpa-dnc-with-phoebe/)
+Singapore's PDPA and its Do Not Call rules made operational
 <!-- HIGHLIGHTS:END -->
 
 ---
