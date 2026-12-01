@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**216 free courses** live right now, **2269 sessions** across **18 domains**, on **231 live sites**. All free, all in the browser.
+**218 free courses** live right now, **2281 sessions** across **18 domains**, on **233 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [PDPA + DNC (Singapore)](https://phoebefu6.github.io/learn-pdpa-dnc-with-phoebe/)
-Singapore's PDPA and its Do Not Call rules made operational
+**📘 Today from the shelf** · [Learn Claude](https://phoebefu6.github.io/learn-claude-with-phoebe/)
+Get fluent with Claude and Claude Code - the onboarding course, with a...
 <!-- HIGHLIGHTS:END -->
 
 ---
