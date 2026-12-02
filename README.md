@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**218 free courses** live right now, **2281 sessions** across **18 domains**, on **233 live sites**. All free, all in the browser.
+**221 free courses** live right now, **2299 sessions** across **18 domains**, on **236 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Learn Claude](https://phoebefu6.github.io/learn-claude-with-phoebe/)
-Get fluent with Claude and Claude Code - the onboarding course, with a...
+**📘 Today from the shelf** · [Asking the Right Questions as a Data Scientist](https://phoebefu6.github.io/learn-asking-right-questions-as-ds-with-phoebe/)
+The discovery meeting before any model, run by a data scientist
 <!-- HIGHLIGHTS:END -->
 
 ---
