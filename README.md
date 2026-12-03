@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Asking the Right Questions as a Data Scientist](https://phoebefu6.github.io/learn-asking-right-questions-as-ds-with-phoebe/)
-The discovery meeting before any model, run by a data scientist
+**📘 Today from the shelf** · [Life & Work Automation](https://phoebefu6.github.io/learn-automation-with-phoebe/)
+No-code automation that does not break - is it worth the time, triggers and...
 <!-- HIGHLIGHTS:END -->
 
 ---
