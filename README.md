@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Life & Work Automation](https://phoebefu6.github.io/learn-automation-with-phoebe/)
-No-code automation that does not break - is it worth the time, triggers and...
+**📘 Today from the shelf** · [Autonomous Driving for Data & AI Teams](https://phoebefu6.github.io/learn-autonomous-driving-with-phoebe/)
+A data course on the industry, not a tech tour. Zero fatal crashes in 150...
 <!-- HIGHLIGHTS:END -->
 
 ---
