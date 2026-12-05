@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Autonomous Driving for Data & AI Teams](https://phoebefu6.github.io/learn-autonomous-driving-with-phoebe/)
-A data course on the industry, not a tech tour. Zero fatal crashes in 150...
+**📘 Today from the shelf** · [AWS Foundation for Data Platforms](https://phoebefu6.github.io/learn-aws-foundation-with-phoebe/)
+The layer every data platform stands on: private subnets, endpoints, IAM...
 <!-- HIGHLIGHTS:END -->
 
 ---
