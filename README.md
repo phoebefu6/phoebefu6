@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**221 free courses** live right now, **2299 sessions** across **18 domains**, on **236 live sites**. All free, all in the browser.
+**223 free courses** live right now, **2311 sessions** across **18 domains**, on **238 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [AWS Foundation for Data Platforms](https://phoebefu6.github.io/learn-aws-foundation-with-phoebe/)
-The layer every data platform stands on: private subnets, endpoints, IAM...
+**📘 Today from the shelf** · [Asking the Right Questions as a Data Analyst](https://phoebefu6.github.io/learn-asking-right-questions-as-da-with-phoebe/)
+The first meeting of any data project, run from the data side
 <!-- HIGHLIGHTS:END -->
 
 ---
