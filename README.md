@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Asking the Right Questions as a Data Analyst](https://phoebefu6.github.io/learn-asking-right-questions-as-da-with-phoebe/)
-The first meeting of any data project, run from the data side
+**📘 Today from the shelf** · [Asking the Right Questions as a Data Engineer](https://phoebefu6.github.io/learn-asking-right-questions-as-de-with-phoebe/)
+The discovery meeting before any pipeline, run by a data engineer
 <!-- HIGHLIGHTS:END -->
 
 ---
