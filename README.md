@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**223 free courses** live right now, **2311 sessions** across **18 domains**, on **238 live sites**. All free, all in the browser.
+**225 free courses** live right now, **2339 sessions** across **18 domains**, on **240 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Asking the Right Questions as a Data Engineer](https://phoebefu6.github.io/learn-asking-right-questions-as-de-with-phoebe/)
-The discovery meeting before any pipeline, run by a data engineer
+**📘 Today from the shelf** · [Personal Branding](https://phoebefu6.github.io/learn-personal-branding-with-phoebe/)
+Build a reputation that compounds, following a fictional analyst
 <!-- HIGHLIGHTS:END -->
 
 ---
