@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Personal Branding](https://phoebefu6.github.io/learn-personal-branding-with-phoebe/)
-Build a reputation that compounds, following a fictional analyst
+**📘 Today from the shelf** · [Physical AI & Robotics Data](https://phoebefu6.github.io/learn-physical-ai-robotics-with-phoebe/)
+What changes when a model moves a physical arm
 <!-- HIGHLIGHTS:END -->
 
 ---
