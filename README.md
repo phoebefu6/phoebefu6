@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Physical AI & Robotics Data](https://phoebefu6.github.io/learn-physical-ai-robotics-with-phoebe/)
-What changes when a model moves a physical arm
+**📘 Today from the shelf** · [PKM](https://phoebefu6.github.io/learn-pkm-with-phoebe/)
+One big folder answers zero of sixteen questions by looking; sorting it into...
 <!-- HIGHLIGHTS:END -->
 
 ---
