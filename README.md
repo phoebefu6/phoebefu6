@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**225 free courses** live right now, **2339 sessions** across **18 domains**, on **240 live sites**. All free, all in the browser.
+**226 free courses** live right now, **2353 sessions** across **18 domains**, on **241 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [PKM](https://phoebefu6.github.io/learn-pkm-with-phoebe/)
-One big folder answers zero of sixteen questions by looking; sorting it into...
+**📘 Today from the shelf** · [Amazon Quick Crash Course](https://phoebefu6.github.io/learn-amazon-quick-with-phoebe/)
+AWS's agentic workspace in three sessions
 <!-- HIGHLIGHTS:END -->
 
 ---
