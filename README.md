@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**226 free courses** live right now, **2353 sessions** across **18 domains**, on **241 live sites**. All free, all in the browser.
+**227 free courses** live right now, **2367 sessions** across **18 domains**, on **242 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Amazon Quick Crash Course](https://phoebefu6.github.io/learn-amazon-quick-with-phoebe/)
-AWS's agentic workspace in three sessions
+**📘 Today from the shelf** · [Product Thinking: What To Build, and Whether](https://phoebefu6.github.io/learn-product-thinking-with-phoebe/)
+The on-ramp for anyone who has been asked to get a thing built. Find the job...
 <!-- HIGHLIGHTS:END -->
 
 ---
