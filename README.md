@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**227 free courses** live right now, **2367 sessions** across **18 domains**, on **242 live sites**. All free, all in the browser.
+**228 free courses** live right now, **2381 sessions** across **18 domains**, on **243 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Product Thinking: What To Build, and Whether](https://phoebefu6.github.io/learn-product-thinking-with-phoebe/)
-The on-ramp for anyone who has been asked to get a thing built. Find the job...
+**📘 Today from the shelf** · [Excel & Sheets for Analysts](https://phoebefu6.github.io/learn-excel-sheets-with-phoebe/)
+Spreadsheets taught as data work with silent failure modes
 <!-- HIGHLIGHTS:END -->
 
 ---
