@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**228 free courses** live right now, **2381 sessions** across **18 domains**, on **243 live sites**. All free, all in the browser.
+**230 free courses** live right now, **2409 sessions** across **18 domains**, on **245 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Excel & Sheets for Analysts](https://phoebefu6.github.io/learn-excel-sheets-with-phoebe/)
-Spreadsheets taught as data work with silent failure modes
+**📘 Today from the shelf** · [Business Cases & ROI](https://phoebefu6.github.io/learn-business-cases-roi-with-phoebe/)
+A case a finance team will sign, on Keelson Mutual's constructed...
 <!-- HIGHLIGHTS:END -->
 
 ---
