@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**230 free courses** live right now, **2409 sessions** across **18 domains**, on **245 live sites**. All free, all in the browser.
+**232 free courses** live right now, **2421 sessions** across **18 domains**, on **248 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Business Cases & ROI](https://phoebefu6.github.io/learn-business-cases-roi-with-phoebe/)
-A case a finance team will sign, on Keelson Mutual's constructed...
+**📘 Today from the shelf** · [Learn GitHub](https://phoebefu6.github.io/learn-github-with-phoebe/)
+GitHub for non-coders - what repos, issues, and pull requests are, and why...
 <!-- HIGHLIGHTS:END -->
 
 ---
