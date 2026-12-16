@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Learn GitHub](https://phoebefu6.github.io/learn-github-with-phoebe/)
-GitHub for non-coders - what repos, issues, and pull requests are, and why...
+**📘 Today from the shelf** · [Platform as Code: GitLab, Scalr, AWS](https://phoebefu6.github.io/learn-gitlab-scalr-aws-with-phoebe/)
+Wire the deploy path end to end: GitLab CI hands Terraform to Scalr remote...
 <!-- HIGHLIGHTS:END -->
 
 ---
