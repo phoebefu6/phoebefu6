@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Platform as Code: GitLab, Scalr, AWS](https://phoebefu6.github.io/learn-gitlab-scalr-aws-with-phoebe/)
-Wire the deploy path end to end: GitLab CI hands Terraform to Scalr remote...
+**📘 Today from the shelf** · [Learn GitLab](https://phoebefu6.github.io/learn-gitlab-with-phoebe/)
+GitLab as what it adds over git plus a host
 <!-- HIGHLIGHTS:END -->
 
 ---
