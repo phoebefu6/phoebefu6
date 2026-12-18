@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**232 free courses** live right now, **2421 sessions** across **18 domains**, on **248 live sites**. All free, all in the browser.
+**244 free courses** live right now, **2509 sessions** across **18 domains**, on **260 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Learn GitLab](https://phoebefu6.github.io/learn-gitlab-with-phoebe/)
-GitLab as what it adds over git plus a host
+**📘 Today from the shelf** · [Model Evaluation](https://phoebefu6.github.io/learn-model-evaluation-with-phoebe/)
+Every metric is an opinion about which mistakes matter. Both families in one...
 <!-- HIGHLIGHTS:END -->
 
 ---
