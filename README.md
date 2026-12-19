@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**244 free courses** live right now, **2509 sessions** across **18 domains**, on **260 live sites**. All free, all in the browser.
+**247 free courses** live right now, **2527 sessions** across **18 domains**, on **263 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -31,8 +31,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Model Evaluation](https://phoebefu6.github.io/learn-model-evaluation-with-phoebe/)
-Every metric is an opinion about which mistakes matter. Both families in one...
+**📘 Today from the shelf** · [Ship It: The Playbook](https://phoebefu6.github.io/learn-ship-playbook-with-phoebe/)
+The shared spine every vertical roadmap imports. Five use-case categories as...
 <!-- HIGHLIGHTS:END -->
 
 ---
