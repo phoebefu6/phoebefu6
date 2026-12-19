@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**247 free courses** live right now, **2527 sessions** across **18 domains**, on **263 live sites**. All free, all in the browser.
+**248 free courses** live right now, **2533 sessions** across **18 domains**, on **265 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Ship It: The Playbook](https://phoebefu6.github.io/learn-ship-playbook-with-phoebe/)
-The shared spine every vertical roadmap imports. Five use-case categories as...
+**📘 Today from the shelf** · [Prompt Engineering](https://phoebefu6.github.io/learn-prompt-engineering-with-phoebe/)
+Two tracks on prompting that holds up in production
 <!-- HIGHLIGHTS:END -->
 
 ---
