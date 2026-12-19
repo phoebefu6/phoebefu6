@@ -27,6 +27,7 @@
 | 🧰 | **Data skills** - installable, real runs on real rows | [phoebe-data-skills ↗](https://phoebefu6.github.io/phoebe-data-skills/) |
 | 🚢 | **Build log** - what I ship | [phoebe-the-builder ↗](https://phoebefu6.github.io/phoebe-the-builder/) |
 | 🎨 | **Explainers** - data and AI, in pictures | [sketch-ideas-with-phoebe ↗](https://phoebefu6.github.io/sketch-ideas-with-phoebe/) |
+| 🗺️ | **Book maps** - big books as one argument map each, my notes and reflections | [book-visuals-with-phoebe ↗](https://phoebefu6.github.io/book-visuals-with-phoebe/) |
 
 ---
 
