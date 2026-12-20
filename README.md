@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**248 free courses** live right now, **2533 sessions** across **18 domains**, on **265 live sites**. All free, all in the browser.
+**251 free courses** live right now, **2561 sessions** across **18 domains**, on **268 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Prompt Engineering](https://phoebefu6.github.io/learn-prompt-engineering-with-phoebe/)
-Two tracks on prompting that holds up in production
+**📘 Today from the shelf** · [AI + Leadership](https://phoebefu6.github.io/learn-ai-leadership-with-phoebe/)
+How leaders lead in the AI age - a leader (no-code) + manager (hands-on)...
 <!-- HIGHLIGHTS:END -->
 
 ---
