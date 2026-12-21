@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**251 free courses** live right now, **2561 sessions** across **18 domains**, on **268 live sites**. All free, all in the browser.
+**252 free courses** live right now, **2575 sessions** across **18 domains**, on **268 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [AI + Leadership](https://phoebefu6.github.io/learn-ai-leadership-with-phoebe/)
-How leaders lead in the AI age - a leader (no-code) + manager (hands-on)...
+**📘 Today from the shelf** · [Data Warehouse](https://phoebefu6.github.io/learn-data-warehouse-with-phoebe/)
+Build Daybreak's first warehouse on real in-browser DuckDB
 <!-- HIGHLIGHTS:END -->
 
 ---
