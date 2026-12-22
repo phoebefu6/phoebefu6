@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Data Warehouse](https://phoebefu6.github.io/learn-data-warehouse-with-phoebe/)
-Build Daybreak's first warehouse on real in-browser DuckDB
+**📘 Today from the shelf** · [Databricks: Lakehouse for Data & AI](https://phoebefu6.github.io/learn-databricks-with-phoebe/)
+The lakehouse as Databricks builds it - Delta tables that remember, time...
 <!-- HIGHLIGHTS:END -->
 
 ---
