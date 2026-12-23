@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Databricks: Lakehouse for Data & AI](https://phoebefu6.github.io/learn-databricks-with-phoebe/)
-The lakehouse as Databricks builds it - Delta tables that remember, time...
+**📘 Today from the shelf** · [Learn DataOps](https://phoebefu6.github.io/learn-dataops-with-phoebe/)
+DevOps, data CI/CD, MLOps and DBOps for data teams
 <!-- HIGHLIGHTS:END -->
 
 ---
