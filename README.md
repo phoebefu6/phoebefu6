@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**252 free courses** live right now, **2575 sessions** across **18 domains**, on **268 live sites**. All free, all in the browser.
+**255 free courses** live right now, **2595 sessions** across **18 domains**, on **271 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Data Visualization](https://phoebefu6.github.io/learn-dataviz-with-phoebe/)
-A 21 percent difference, shown as 173 percent, by a chart nobody thought was...
+**📘 Today from the shelf** · [Stakeholder Management for Data Leaders](https://phoebefu6.github.io/learn-stakeholder-management-with-phoebe/)
+Managing up and sideways for data leaders
 <!-- HIGHLIGHTS:END -->
 
 ---
