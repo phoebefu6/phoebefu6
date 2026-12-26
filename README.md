@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**255 free courses** live right now, **2595 sessions** across **18 domains**, on **271 live sites**. All free, all in the browser.
+**263 free courses** live right now, **2643 sessions** across **18 domains**, on **282 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Stakeholder Management for Data Leaders](https://phoebefu6.github.io/learn-stakeholder-management-with-phoebe/)
-Managing up and sideways for data leaders
+**📘 Today from the shelf** · [Lake Formation & Governed Athena](https://phoebefu6.github.io/learn-lake-formation-athena-with-phoebe/)
+Who sees which part of the lake: Lake Formation grants and LF-Tags, PII by...
 <!-- HIGHLIGHTS:END -->
 
 ---
