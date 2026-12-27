@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**263 free courses** live right now, **2643 sessions** across **18 domains**, on **282 live sites**. All free, all in the browser.
+**269 free courses** live right now, **2679 sessions** across **18 domains**, on **293 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Lake Formation & Governed Athena](https://phoebefu6.github.io/learn-lake-formation-athena-with-phoebe/)
-Who sees which part of the lake: Lake Formation grants and LF-Tags, PII by...
+**📘 Today from the shelf** · [Sketchnoting](https://phoebefu6.github.io/learn-sketchnoting-with-phoebe/)
+Typing along kept ten of a talk's twelve ideas in 286 words, 84 percent of...
 <!-- HIGHLIGHTS:END -->
 
 ---
