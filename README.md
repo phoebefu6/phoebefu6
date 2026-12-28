@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**269 free courses** live right now, **2679 sessions** across **18 domains**, on **293 live sites**. All free, all in the browser.
+**270 free courses** live right now, **2685 sessions** across **18 domains**, on **294 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Sketchnoting](https://phoebefu6.github.io/learn-sketchnoting-with-phoebe/)
-Typing along kept ten of a talk's twelve ideas in 286 words, 84 percent of...
+**📘 Today from the shelf** · [Metadata, Catalog & Lineage](https://phoebefu6.github.io/learn-metadata-catalog-lineage-with-phoebe/)
+A catalog as a product: owners, definitions, lineage and the open tools that...
 <!-- HIGHLIGHTS:END -->
 
 ---
