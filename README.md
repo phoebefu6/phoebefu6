@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**270 free courses** live right now, **2685 sessions** across **18 domains**, on **294 live sites**. All free, all in the browser.
+**271 free courses** live right now, **2691 sessions** across **18 domains**, on **295 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Metadata, Catalog & Lineage](https://phoebefu6.github.io/learn-metadata-catalog-lineage-with-phoebe/)
-A catalog as a product: owners, definitions, lineage and the open tools that...
+**📘 Today from the shelf** · [Data & AI Governance 101](https://phoebefu6.github.io/learn-governance-101-with-phoebe/)
+The plain-English on-ramp to the governance shelf
 <!-- HIGHLIGHTS:END -->
 
 ---
