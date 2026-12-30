@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Data & AI Governance 101](https://phoebefu6.github.io/learn-governance-101-with-phoebe/)
-The plain-English on-ramp to the governance shelf
+**📘 Today from the shelf** · [Graph & Network Analytics](https://phoebefu6.github.io/learn-graph-analytics-with-phoebe/)
+Some answers are not in any row. Build a graph from tables, rank what...
 <!-- HIGHLIGHTS:END -->
 
 ---
