@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**271 free courses** live right now, **2691 sessions** across **18 domains**, on **295 live sites**. All free, all in the browser.
+**287 free courses** live right now, **2795 sessions** across **18 domains**, on **311 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Graph & Network Analytics](https://phoebefu6.github.io/learn-graph-analytics-with-phoebe/)
-Some answers are not in any row. Build a graph from tables, rank what...
+**📘 Today from the shelf** · [Data Collection: APIs & Scraping](https://phoebefu6.github.io/learn-data-collection-with-phoebe/)
+Collect one dataset you can trust, refresh and defend
 <!-- HIGHLIGHTS:END -->
 
 ---
