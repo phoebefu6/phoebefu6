@@ -13,7 +13,7 @@
 </p>
 
 <!-- STATS:START -->
-**287 free courses** live right now, **2795 sessions** across **18 domains**, on **311 live sites**. All free, all in the browser.
+**288 free courses** live right now, **2809 sessions** across **18 domains**, on **312 live sites**. All free, all in the browser.
 <!-- STATS:END -->
 
 ---
@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Data Collection: APIs & Scraping](https://phoebefu6.github.io/learn-data-collection-with-phoebe/)
-Collect one dataset you can trust, refresh and defend
+**📘 Today from the shelf** · [Data Products](https://phoebefu6.github.io/learn-data-product-with-phoebe/)
+A guided tour of 29 data products from cloud infrastructure to agentic AI...
 <!-- HIGHLIGHTS:END -->
 
 ---
