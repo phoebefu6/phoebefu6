@@ -32,8 +32,8 @@
 ---
 
 <!-- HIGHLIGHTS:START -->
-**📘 Today from the shelf** · [Data Products](https://phoebefu6.github.io/learn-data-product-with-phoebe/)
-A guided tour of 29 data products from cloud infrastructure to agentic AI...
+**📘 Today from the shelf** · [Data Reliability: SLOs & On-call](https://phoebefu6.github.io/learn-data-reliability-with-phoebe/)
+The promise, the budget and the people on call for a data pipeline. SLIs for...
 <!-- HIGHLIGHTS:END -->
 
 ---
